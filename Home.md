@@ -1,0 +1,1 @@
+Welcome to the Commit wiki! Here you can discover all the ins and outs, and the quirks, of my indie game! Note: dont expect this to be very understandable, as this is just one of my efforts to clean up the development of my game.
